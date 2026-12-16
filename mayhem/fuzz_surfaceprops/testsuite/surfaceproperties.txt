@@ -1,0 +1,29 @@
+"default"
+{
+"density" "2000"
+"elasticity" "0.25"
+"friction" "0.8"
+"dampening" "0.0"
+"stepleft" "Default.StepLeft"
+"stepright" "Default.StepRight"
+"bulletimpact" "Default.BulletImpact"
+"gamematerial" "C"
+}
+"metal"
+{
+"base" "default"
+"elasticity" "0.1"
+"friction" "0.4"
+"density" "2700"
+"thickness" "0.5"
+"audioreflectivity" "0.83"
+"gamematerial" "M"
+"impacthard" "Metal.ImpactHard"
+}
+"metal_box"
+{
+"base" "metal"
+"thickness" "0.1"
+"jumpfactor" "1.2"
+"maxspeedfactor" "0.9"
+}

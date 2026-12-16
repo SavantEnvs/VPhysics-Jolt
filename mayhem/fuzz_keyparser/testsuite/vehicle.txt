@@ -1,0 +1,34 @@
+vehicle {
+"wheelsperaxle" "2"
+"body" {
+"massCenterOverride" "0 0 8"
+"addgravity" "0.33"
+}
+"engine" {
+"horsepower" "200"
+"maxrpm" "4500"
+"maxspeed" "40"
+"gear" "1.5"
+"gear" "2.5"
+"boost" {
+"force" "1.5"
+"duration" "1"
+}
+}
+"steering" {
+"degreesSlow" "50"
+"degreesFast" "18"
+}
+"axle" {
+"wheel" {
+"radius" "16"
+"mass" "100"
+"material" "jeeptire"
+}
+"suspension" {
+"springConstant" "160"
+"springDamping" "0.6"
+}
+"torquefactor" "1.0"
+}
+}

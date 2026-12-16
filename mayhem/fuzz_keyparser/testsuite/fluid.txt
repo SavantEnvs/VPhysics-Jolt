@@ -1,0 +1,8 @@
+fluid {
+"index" "0"
+"surfaceprop" "water"
+"damping" "0.1"
+"surfaceplane" "0 0 1 10"
+"currentvelocity" "1 0 0"
+"contents" "32"
+}

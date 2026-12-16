@@ -1,0 +1,10 @@
+project: savantenvs/VPhysics-Jolt
+target: fuzz_keyparser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_keyparser/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_keyparser
+    libfuzzer: true
+    timeout: 5
